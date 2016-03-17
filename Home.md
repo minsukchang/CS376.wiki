@@ -5,5 +5,8 @@ Welcome to the CS376 wiki!
 | Date 	  | Topic	        | Reading |
 |:-:	  |---	                |---	  |
 |3/14/2016|Foundation           | [[As We May Think]], Vannevar Bush, The Atlantic Monthly, July 1945. |
-|3/16/2016|Ubiquitous Computing	| [[The Computer for the 21st Century]], Mark Weiser  	|
-|   	  |   	                |   	|
+|3/16/2016|Ubiquitous Computing	| [[The Computer for the 21st Century]], Mark Weiser, Scientific American, September 1991, pp. 94 - 104.  	|
+|   	  |Ubiquitous Computing | [[Skinput: Appropriating the Body as an Input Surface]], Chris Harrison, Desney Tan, and Dan Morris. CHI 2010. |
+|         |Social + Crowd Computing|[[Soylent: A Word Processor with a Crowd Inside.]] Bernstein, M., Little, G., Miller, R.C., Hartmann, B., Ackerman, M., Karger, D.R., Crowell, D., and Panovich, K. In Proc. UIST 2010. ACM Press.|
+|         |Social + Crowd Computing|[[Experimental evidence of massive-scale emotional contagion through social networks]] Kramer, et al. NYTimes followup|
+|         |||
