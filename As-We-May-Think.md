@@ -1,6 +1,6 @@
 PDF Link: http://doi.acm.org/10.1145/227181.227186
 
-Summary: 
+*Summary*
 
 "new relationship between thinking man and the sum of our knowledge." 
 
@@ -13,3 +13,5 @@ Bush emphasizes the fact that technology is there to assist human, not to destru
 It is very interesting to read this article at my time, especially with the whole alphaGo fiasco, where Koreans think AI in its final form will destroy mankind. AI is just another technology that will be an essential tool for humans, it will only empower our ability to solve complex problems, if used ethically. 
 
 I also came to realize, the concerns and debates related ethics and moral use of technology has been around since long before than I had thought.
+
+3/14/2016
