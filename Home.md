@@ -1,5 +1,7 @@
 Welcome to the CS376 wiki!
 --------------------------
+unpolished self notes from following CS376 Syllabus
+
 
 
 | Date 	  | Topic	        | Reading |
