@@ -1,6 +1,6 @@
 PDF Link: http://doi.acm.org/10.1145/227181.227186
 
-*Summary*
+**Summary**
 
 "new relationship between thinking man and the sum of our knowledge." 
 
