@@ -14,4 +14,4 @@ It is very interesting to read this article at my time, especially with the whol
 
 I also came to realize, the concerns and debates related ethics and moral use of technology has been around since long before than I had thought.
 
-3/14/2016
+3/14/2016 MS
