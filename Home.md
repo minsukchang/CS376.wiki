@@ -1,6 +1,6 @@
 Welcome to the CS376 wiki!
 --------------------------
-unpolished self notes from following CS376 Syllabus
+unpolished self notes from following [[CS376 Syllabus|http://hcicourses.stanford.edu/cs376/2015/syllabus.php]]
 
 
 
