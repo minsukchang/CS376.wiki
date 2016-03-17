@@ -20,4 +20,4 @@ While it is true that our display technology is incredibly advanced(they are rea
 
 Also, I think we lack softwares that are able to manage and juggle interactions on different devices. Currently each device is interested in interactions coming to itself only. Echo and Siri cannot talk to each other. Can I ask Siri to talk to Echo to buy a can of tomato soup? If I have two iphones and start recording, they will each record the same sound in mono equally. But what if there's a software that allows multiple iphones in formation to become a stereo recording environment? These are some of the application areas that I haven't personally seen enough examples of, but would like to see more of. 
 
-3/16/2016
+3/16/2016 MS
