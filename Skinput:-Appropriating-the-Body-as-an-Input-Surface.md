@@ -2,4 +2,12 @@
 
 ** Summary **
 
+Just after I ranted about our limited imagination on display devices, I come across this paper, where your entire body is now a candidate for touchscreen display device. Similar technology only exists in SF movies. 
+
+Skinput seems like the most advanced wearable technology (and bio-sensing is awesome), however, I can't stop questioning its pragmaticality. The wearables seem bulky, and I don't like the fact that the arm/hand being displayed on are tied. 
+
+Nevertheless, it's very interesting in the way that Skinput tries to explore different options in input mechanisms, and possibly exposing new interface/interaction problems. 
+
+Personally, it's hard to imagine whether Skinput will become a standard. It seems the challenge lies in building smaller wearable part with better sensors. I'd be interested in keeping myself updated with following research results. 
+
 3/17/2016
