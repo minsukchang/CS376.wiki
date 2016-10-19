@@ -13,9 +13,32 @@ unpolished self notes from following [[CS376 Syllabus|http://hcicourses.stanford
 |10/14/2016|Social + Crowd Computing|[[Experimental evidence of massive-scale emotional contagion through social networks]] Kramer, et al. NYTimes followup|
 |         |Design & Creation|[[Getting the Right Design and the Design Right: Testing Many Is Better Than One]], Maryam Tohidi, William Buxton, Ronald Baecker, Abigail Sellen, CHI 2006|
 |         |Design & Creation| [[Webzeitgeist: Design Mining the Web.]] Ranjitha Kumar, Arvind Satyanarayan, Cesar Torres, Maxine Lim, Salman Ahmad, Scott R. Klemmer, Jerry O. Talton, CHI 201|
-| 	  | 	        | |
-| 	  | 	        | |
-| 	  | 	        | |
 
-
+|       |          |Activity sensing in the wild: a field trial of ubifit garden. Consolvo et al.|
+|       |          |HydroSense: infrastructure-mediated single-point sensing of whole-home water activity. Froehlich, J. E., Larson, E., Campbell, T., Haggerty, C., Fogarty, J., and Patel, S. N. Ubicomp 2009.|
+|       |          |Tangible Bits: Towards Seamless Interfaces between People, Bits and Atoms Hiroshi Ishii and Brygg Ullmer|
+|||inFORM: Dynamic Physical Affordances and Constraints through Shape and Object Actuation, Sean Follmer, Daniel Leithinger, Alex Olwal, Akimitsu Hogge, Hiroshi Ishii. UIST 2013. (Video)|
+|||Multi-Touch Systems that I Have Known and Loved, Bill Buxton.|
+|||Exploring and Finding Information. Peter Pirolli. Chapter 7: HCI Models, Theories, and Frameworks.|
+|||Cognitive Architectures and Cognitive Engineering Models in Human-Computer Interaction. Peter Pirolli.|
+|||Understanding the natural and artificial worlds. Simon, H.A. In The Sciences of the Artificial, Chapter 1. Cambridge, MA: MIT Press. pp. 1-24|
+|||Phenomena.. Arthur, W. Brian. In The Nature of Technology, Ch 3. pp. 45-67. New York: Free Press.|
+|||Using Social Psychology to Motivate Contributions to Online Communities , Gerard Beenen, Kimberly Ling, Xiaoquin Wang, Klarissa Chang, Dan Frankowski. CSCW 2004.|
+|||The anatomy of a large-scale social search engine. Damon Horowitz and Sepandar D. Kamvar. WWW 2010.|
+|||Games with a purpose Luis von Ahn. IEEE Computer, 2006.|
+|||Expert Crowdsourcing with Flash Teams Retelny et al.|
+|||Design-oriented human-computer interaction.Fallman.|
+|||Quantifying Visual Preferences Around the World Katharina Reinecke, Krzysztof Z. Gajos.|
+|||SILK: sketching interfaces like krazy James Landay.|
+|||Voyant: Generating Structured Feedback on Visual Designs Using a Crowd of Non-Experts. Anbang Xu, Shih-Wen Huang, Brian P. Bailey.CSCW 2014.|
+|||Information Needs in Collocated Software Development Teams Andy Ko|
+|||Emergent, Crowd-scale Programming Practice in the IDE. Ethan Fast, Daniel Steffee, Lucy Wang, Joel Brandt, Michael S. Bernstein. CHI 2014.|
+|||Beyond Being There. Jim Hollan and Scott Stornetta. CHI 1992.|
+|||Social translucence: an approach to designing systems that support social processes. Tom Erickson and Wendy Kellogg. TOCHI 2000.|
+|||Let's Get Together: The Formation and Success of Online Creative Collaborations. Burr Settles and Steven Dow. CHI 2013.|
+|||Content-based tools for editing audio stories. Rubin and Agrawala.|
+|||Information Visualization (Ch. 1), Stuart K. Card, Jock D. Mackinlay, Ben Shneiderman in Readings in Information Visualization: Using Vision to Think, Morgan Kaufmann Publishers, 1999, pp. 1 - 34. (FilmFinder video, Treemap video, book website)|
+|||Design Principles for Visual Communication,Maneesh Agrawala, Wilmot Li, and Floraine Berthouzoz|
+|||Postcolonial Computing: A Lens on Design and Development, Lilly Irani, Janet Vertesi, Paul Dourish, Kavita Philip, Rebecca E. Grinter|
+|||Yesterday's tomorrows: notes on ubiquitous computing's dominant vision Genevieve Bell, Paul Dourish|
 
