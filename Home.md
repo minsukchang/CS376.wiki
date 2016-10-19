@@ -37,7 +37,7 @@ unpolished self notes from following [[CS376 Syllabus|http://hcicourses.stanford
 |         |Creativity|[[Let's Get Together: The Formation and Success of Online Creative Collaborations]]. Burr Settles and Steven Dow. CHI 2013.|
 |         |Creativity|[[Content-based tools for editing audio stories]]. Rubin and Agrawala.|
 |         |Visulization|[[Information Visualization (Ch. 1)]], Stuart K. Card, Jock D. Mackinlay, Ben Shneiderman in Readings in Information Visualization: Using Vision to Think, Morgan Kaufmann Publishers, 1999, pp. 1 - 34. (FilmFinder video, Treemap video, book website)|
-|         |Visulization|D]]esign Principles for Visual Communication]], Maneesh Agrawala, Wilmot Li, and Floraine Berthouzoz|
+|         |Visulization|[[Design Principles for Visual Communication]], Maneesh Agrawala, Wilmot Li, and Floraine Berthouzoz|
 |         |Critiques of HCI|[[Postcolonial Computing: A Lens on Design and Development]], Lilly Irani, Janet Vertesi, Paul Dourish, Kavita Philip, Rebecca E. Grinter|
 |         |Critiques of HCI|[[Yesterday's tomorrows: notes on ubiquitous computing's dominant vision]] Genevieve Bell, Paul Dourish|
 |:-:	  |---	                |---	  |
