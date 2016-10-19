@@ -40,7 +40,8 @@ unpolished self notes from following [[CS376 Syllabus|http://hcicourses.stanford
 |         |Visulization|[[Design Principles for Visual Communication]], Maneesh Agrawala, Wilmot Li, and Floraine Berthouzoz|
 |         |Critiques of HCI|[[Postcolonial Computing: A Lens on Design and Development]], Lilly Irani, Janet Vertesi, Paul Dourish, Kavita Philip, Rebecca E. Grinter|
 |         |Critiques of HCI|[[Yesterday's tomorrows: notes on ubiquitous computing's dominant vision]] Genevieve Bell, Paul Dourish|
-|:-:	  |---	                |---	  |
+
+
 
 
 there's the updated 2016 version of the syllabus [[here |coursehttp://hcicourses.stanford.edu/cs376/2016/syllabus.php]]
